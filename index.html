@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha seu Albert</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <audio id="musica" src="./music/tokyo.mp3" loop></audio>
+     
+    <div class="janela">
+        <h1>Escolha seu Albert</h1>
+
+        <div class="area-imagem">
+            <img id="imagemAlbert" src="./img/albpe.jpeg" alt="Albert">
+        </div>
+
+        <h2 id="nomeAlbert">Albert Pé</h2>
+
+        <div class="botoes">
+            <button id="anterior">&lt;</button>
+            <button id="escolher">Escolher Albert</button>
+            <button id="proximo">&gt;</button>
+        </div>
+    </div>
+
+    
+    <div class="overlay" id="overlay">
+        <div class="janela-parabens">
+
+            <img id="imagemEscolhida" src="" alt="Albert escolhido">
+
+            <h2 id="mensagem"></h2>
+
+            <button id="fechar">Fechar</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
